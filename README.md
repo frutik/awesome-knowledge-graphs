@@ -76,3 +76,4 @@ Graphs and Knowledge Graphs - trying to build up my knowledge in this area. As p
 * [Tinkerpop/Gremlin](https://tinkerpop.apache.org/gremlin.html)
 * Grakn -> [TypeDB](https://typedb.com/)
 * [Ebay's Akutan - A distributed knowledge graph store](https://github.com/eBay/akutan)
+* [Helix Foundry](https://github.com/HelixDB/helix-foundry) - Open-source (Apache-2.0) tool that turns databases, SaaS tools and documents into one ontology and knowledge graph, with every value traced to its source
