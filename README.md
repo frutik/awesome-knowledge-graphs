@@ -60,6 +60,7 @@ Graphs and Knowledge Graphs - trying to build up my knowledge in this area. As p
 * [Determining compatibility](https://towardsdatascience.com/determining-compatibility-b952d941c22a)
 * [Dynamic website navigation with Faceted search, using RDFox](https://medium.com/oxford-semantic-technologies/dynamic-website-navigation-with-faceted-search-using-rdfox-ce6c3753a35d)
 * [BJJGraph](https://bjjgraph.org) - Brazilian jiu-jitsu as a knowledge graph: positions and techniques as nodes, every edge with an authored attempt probability and outcome distribution for gi and no-gi.
+* [Health Vietnam Medical Knowledge Graph](https://github.com/healthvietnam/healthvietnam.com) - Multilingual medical knowledge graph linking 28 clinical specialties, 961 A–Z health & nutrition topics, and 41 clinical tools across 15 languages (CC BY 4.0), exposed via a public 2-level JSON graph endpoint (`https://healthvietnam.com/api/graph.json`), OpenAPI 3.1, 5 `SKILL.md` skills, and a zero-auth Remote MCP server.
 
 ## e-Learning
 
