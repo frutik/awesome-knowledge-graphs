@@ -76,3 +76,4 @@ Graphs and Knowledge Graphs - trying to build up my knowledge in this area. As p
 * [Tinkerpop/Gremlin](https://tinkerpop.apache.org/gremlin.html)
 * Grakn -> [TypeDB](https://typedb.com/)
 * [Ebay's Akutan - A distributed knowledge graph store](https://github.com/eBay/akutan)
+* [Relational Identity Structure (RIS) - Python graph-based entity resolution prototype using deterministic weighted relational hash signatures](https://github.com/antofallea/relational-identity-structure)
