@@ -77,3 +77,4 @@ Graphs and Knowledge Graphs - trying to build up my knowledge in this area. As p
 * Grakn -> [TypeDB](https://typedb.com/)
 * [Ebay's Akutan - A distributed knowledge graph store](https://github.com/eBay/akutan)
 * [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - Apache-2.0 INT8 ONNX model extracting typed entities, directional relations, and W3C Schema.org JSON-LD graphs with exact character offsets in Python and Java 17+.
+* [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source self-hosted knowledge base and context plane on ClickHouse with entity-triple graphs, document ingestion, and code-linked agent memory
